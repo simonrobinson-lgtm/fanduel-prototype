@@ -1,3 +1,3 @@
 # FanDuel concept prototype
 
-Password protected. Ask Metalab for access.
+Greyscale concept prototype by Metalab. The page is encrypted and needs a password to open. All data in it is sample data.
